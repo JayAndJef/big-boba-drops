@@ -1,0 +1,28 @@
+.bgbeautiful {
+    background:
+        radial-gradient(circle at 20% 80%, #ff00ff 0%, #5c5326, transparent 45%),
+        linear-gradient(113deg, #00ff00 0%, #6e471b, #ff0000 100%),
+        repeating-conic-gradient(#00ffff 0% 10%, #ff1493 10% 20%);
+    background-blend-mode: difference;
+    min-height: 100vh;
+}
+
+body {
+    margin: 0;
+    font-family: "Comic Sans MS", "Comic Sans", cursive;
+}
+
+img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    box-sizing: border-box;
+    padding: 12px;
+    background: linear-gradient(90deg, red, orange, yellow, lime, cyan, blue, magenta, red);
+    background-size: 200% 100%;
+    animation: rainbow 3s linear infinite;
+}
+
+@keyframes rainbow {
+    to {background-position: 200% 0;}
+}
